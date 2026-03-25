@@ -1,0 +1,1028 @@
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scroll-padding: 0px;
+    /* -ms-scrollbar-shadow-color: #847f7f; */
+    
+}
+header{
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    background-color: #fff;
+   
+    width: 100%;
+    height: 80px;
+    box-shadow: 0 2px 5px -2px #0000001a;
+    transition: all .6s ease;
+   
+}
+header div{
+    
+    display: flex;
+    justify-content: space-evenly;
+    /* padding: 20px; */
+    
+}
+
+header div img{
+    width: 180px;
+    height: 60px;
+    transform: translateX(-80px);
+    padding-top: 20px ;
+    object-fit: contain;
+    /* padding-bottom: 10px; */
+
+}
+header div nav{
+    transform: translateX(-50px);
+     padding-top: 27px ;
+     
+
+}
+header div nav a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    margin:  20px; 
+    font-size: 18px;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+   
+}
+header div nav a:hover{
+    color: #4b9e22;
+    border-bottom: 2px solid #4b9e22;
+    transition: all 0.7s ease;
+
+
+}
+aside{
+            background-color: gray;
+            width: 200px;
+            text-align: center;
+            height: 550px;
+            padding-top: 20px;
+            box-shadow: 0 0 10px black;
+            display: none;
+
+        }
+
+aside a{
+            text-decoration: none;
+            display: block;
+            padding: 20px 25px;
+            color: whitesmoke;
+            font-size: 20px;
+        }
+aside a:hover{
+            background-color: lightgray;
+            color: black;
+        }
+.icons{
+    padding-top: 27px ;
+}
+.icons a{
+    padding-right: 20px;
+    color: black;
+}
+.icons a:hover{
+    color: #4b9e22;
+}
+.burger{
+    margin-top: 80px;
+    width: 100%;
+    height: 100vh;
+}
+.burger .burgerI img{
+    width: 100%;
+    height: 100vh;
+}
+.burger .burgerI
+{
+    position: relative;
+}
+.burger .burgerI .burgerC{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: #fff;
+}
+.burger .burgerC{
+    position: relative;
+    width: 690px;
+
+}
+
+.burger .burgerC h1{
+    font-size: 100px;
+    font-weight: 500;
+}
+.burger .burgerC span{
+   position: absolute;
+   left: 200px;
+    color: rgb(224, 221, 221);
+    font-size: 19px;
+}
+.burger .burgerC p{
+    position: absolute;
+    left: 150px;
+}
+
+.burger .burgerC button{
+      position: absolute;
+     
+      left: 200px;
+      margin-top: 40px;
+      width: 150px;
+      height: 40px;
+      background-color: transparent;
+      border: 1px solid rgb(255, 255, 255);
+      color: #fff;
+      font-weight: 500;
+} 
+.burger .burgerC button:hover{
+    border: none;
+    box-shadow: 0 0 10px wheat;
+
+}
+.visit{
+     width: 90%;
+     height: 90vh;
+    margin-top: 50px;
+    
+    
+}
+.visit .our-store{
+    text-align: center;
+     margin-bottom: 50px;
+}
+.visit h1{
+    font-size: 45px;
+    font-weight: bold;
+}
+ 
+.visit figure img{
+    width: 150px;
+    height: 140px;
+}
+.visit .Store figure{
+    width: 400px ;
+    height: 150px;
+    display: flex;
+    
+    justify-content: space-between;
+    box-shadow: 0 2px 10px  #0000001a;
+    border-radius: 8px;
+    position: relative;
+}  
+.visit .Store figure div{
+    position: absolute;
+    top: 40px;
+    left: 170px;
+}
+.visit .Store figure div a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+   
+}
+.visit .Store figure div p{
+    padding-top: 10px;
+    color: rgb(158, 154, 154);
+}
+.Store{
+    width: 100%;
+    height: 200px;
+    display:flex;
+    
+    margin-left:110px;
+}
+.Store figure{
+    margin: 15px;
+      transition: all 0.6s ease;
+} 
+.Store figure:hover{
+    transform: scale(1.04) translateY(-4px);
+    transition: all 0.6s ease;
+}
+.banners{
+     width:100%;
+   
+     display: flex;
+     }
+.banners .food{
+    width: 600px;
+    height: 250px;
+    background-image: url(banner1.webp);
+     background-size: cover;
+    background-position: right;
+    margin-top: 30px;
+    margin-left:120px ;
+    cursor: pointer;
+      transition: all 0.6s ease ;
+  
+}
+.karthi{
+    width: 600px;
+    height: 250px;
+    background-image: url(banner2.webp);
+     background-size: cover;
+    background-position: right;
+    margin-top: 30px;
+    margin-left:110px ;
+    cursor: pointer;
+    transition: all 0.6s ease;
+
+}
+.food:hover{
+    transform: scale(1.2);
+    transition: all 0.6s ease;
+}
+.karthi:hover{
+    transform: scale(1.2);
+    transition: all 0.6s ease;
+}
+
+.banners figure{
+      position: relative;
+}
+.banners figure div{
+    position: absolute;
+    top: 60px;
+    left: 30px;
+}    
+.banners figure div h2{
+    padding: 10px 0px 10px 0px;
+    font-size: 40px;
+}
+.banners figure div button{
+    width: 120px;
+    height: 30px;
+    background-color: black;
+    color: #fff;
+   
+    
+}
+.banners figure div button a{
+    text-decoration: none;
+    color: #fff;
+     font-size: 10px ;
+    font-weight: bold;
+}
+.best .head{
+    text-align: center;
+     margin-bottom: 50px;
+     margin-top: 50px;
+}
+
+.best .head h1{
+    font-size: 45px;
+    font-weight: bold;
+}
+.best1{
+    
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: space-between; */
+}
+.best1{
+    margin-left: 100px;
+    margin-right:100px ;
+}
+.best1 figure{
+    margin:30px ;
+    text-align: center;
+   
+}  
+
+.best figure figcaption{
+    font-weight: 600;
+} 
+.best figure span{
+    color: #4b9e22;
+    font-weight: 600;
+}
+.best1 figure .image img {
+      width: 250px;
+      height: 270px;
+      transition: all 0.6s ease; 
+}
+.best1 figure .image {
+    position: relative;
+
+}
+.best1 figure .image span{
+    position: absolute;
+    bottom: 0px ;
+    left: 0px;
+    width:250px ;
+    background-color: black;
+    height: 40px;
+    padding-top:10px ;
+    opacity: 0;
+     transition: all 0.6s ease;
+}
+.best1 figure .image span a{
+        text-decoration: none;
+        color: rgb(255, 255, 255);
+        font-size: 17px;
+        font-weight: 600;
+}
+.best1 figure .image:hover span
+{
+    opacity: 1;
+    transition: all 0.6s ease;
+}
+.Delicious img{
+    width: 100%;
+    height: 560px;
+}
+.Delicious .cta{
+        position: relative;
+        
+
+}
+.Delicious .taste{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: #fff;
+    text-align: center;
+    font-style: oblique;
+}
+.Delicious .taste h1{
+    font-size: 50px;
+    font-weight:600 ;
+}
+.Delicious .taste button{
+    margin-top: 20px;
+    width: 120px;
+    height: 30px;
+    background-color: black;
+    color: #fff;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.Delicious .taste button:hover{
+    background-color: #4b9e22;
+    transition: all 0.6s ease;
+    box-shadow: 0 0 5px white;
+    
+}
+.hot{
+    margin-top: 30px;
+}
+.hot,.Blogs .head{
+    text-align: center;
+     margin-bottom: 50px;
+
+}
+.hot,.Blogs .head h1{
+    font-size: 40px;
+    font-weight: 600;
+}
+.Blogs figure{
+    width: 350px;
+    height: 310px; 
+    margin: 10px;
+}
+.Blogs figure .image1{
+    width: 350px;
+    height: 250px; 
+    overflow: hidden;
+}
+
+.Blogs figure img{
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease;
+    /* overflow: hidden; */
+}
+.Blogs figure img:hover{
+    transform: scale(1.2);
+}
+.Blogs figure .combined{
+        display: flex;
+        padding: 10px;
+}
+.Blogs figure .date{
+    margin-right: 20px;
+}
+.Blogs figure .date span{
+        font-size: 18px;
+        font-family:sans-serif;
+        font-weight: bold;
+        margin-bottom:7px ;
+}
+.Blogs figure .date button{
+    background: #4b9e22;
+    font-weight:600 ;
+    padding: 3px;
+    color: #fff;
+    border: none;
+}
+.Blogs figure .Store{
+        font-size: 18px;
+        font-family:sans-serif;
+        font-weight: bolder;
+}
+.Blogs .all{
+    display: flex;
+    margin-left: 200px;
+}
+footer{
+    margin-top: 100px;
+    margin-left: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+footer div img{
+   width: 180px;
+    height: 60px;
+    margin-bottom: 20px;
+
+}
+footer div{
+    width: 300px;
+}
+footer div b{
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+footer div a{
+   
+    margin: 5px;
+    font-size: 30px;
+}
+.icons1{
+    margin-top: 20px;
+    margin-bottom:40px ;
+}
+footer ol li{
+    list-style: none;
+    font-size: 16;
+    margin: 10px;
+    color: #847f7f;
+}
+footer ol li:hover{
+    transform: scale(0.9);
+    transition: transform 0.4s ease;
+}
+.menu-icon{
+    display: none;
+}
+
+@media screen and (max-width:1200px){
+    .Blogs .all{
+        margin-left:65px ;
+    }
+    .Blogs figure{
+        width: 350px;
+        
+    }
+    .Blogs figure .image1{
+        width: 300px;
+    }
+    footer{
+        margin-left: 0px; 
+    }
+    
+    .Store{
+        margin-left: 45px;
+        
+    }
+    .visit figure img{
+        width: 140px;
+        height: 130px;
+    }
+    .visit .Store figure div a{
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    }
+    .banners .food{
+        margin-left: 10px;
+    }
+    .banners{
+        margin-left:45px ;
+    }
+    .karthi{
+        margin-left: 10px;
+    }
+    .banners figure div h2{
+        font-size: 30px;
+    }
+    .food:hover{
+    transform: scale(0.8);
+    transition: all 0.6s ease;
+   }
+   .karthi:hover{
+    transform: scale(0.8);
+    transition: all 0.6s ease;
+   }
+   .best1{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 150px;
+    
+   }
+   .best1 figure{
+    margin:10px ;
+    text-align: center;
+    }
+    .best1 figure .image img {
+      width: 200px;
+      height: 220px;
+      transition: all 0.6s ease; 
+    }
+    .best1 figure .image span{
+        width: 200px;
+    }
+
+   header div img{
+    transform: translateX(-20px);
+   }
+   
+   .menu-icon{
+    display: block;
+   }
+   header div nav{
+        position: absolute;
+        top: 100%;
+        width: 100%;
+        height: 400px;
+        right: 100%;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        border-radius: 0px 0px 20px 20px;
+        padding: 10px 0;
+        box-shadow: 0px 20px 20px rgb(15 54 55 / 20%);
+        clip-path: circle(144% at 0% 0%);
+        transition: all .55s ease-in-out;
+        
+   }
+    header div nav a{
+        display: block;
+        padding: 0;
+        font-size: 22px;
+        font-weight: 600;
+        border-bottom: none;
+    }
+    header div nav a:hover{
+        border-bottom: none;
+    }
+     header div nav.open{
+        right: 0;
+     }
+    
+    
+
+}
+ @media screen and (max-width:1012px){
+    .Blogs .all{
+        display: flex;
+        flex-wrap: wrap;
+        margin-left:100px;
+    }
+    .Blogs figure{
+        width: 250px;
+    }
+     .Blogs figure .image1{
+        width: 250px;
+        height: 200px;
+    }
+   
+    .Store{
+    width: 100%;
+    height: 400px;
+    display:flex;
+    flex-wrap: wrap;
+    margin-left:50px;
+   }
+   .Store figure{
+     margin-left:170px;
+   }
+  
+   .banners{
+    margin-top: 160px;
+    margin-left: 90px;
+    display: flex;
+    flex-wrap: wrap;
+   }
+   .banners .food,.karthi{
+    width: 500px;
+    margin-left:100px ;
+   }
+   .best{
+    margin-top: 660px;
+   }
+   .best1{
+      display:flex;
+      flex-wrap: wrap;
+       margin-left: 120px;
+   }
+   .best1 figure .image img {
+      width: 180px;
+      height: 200px;
+      transition: all 0.6s ease; 
+    }
+    .best1 figure .image span{
+        width: 180px;
+    }
+   #best{
+    margin-top: 0px;
+   }
+   .best1 figure{
+        margin: 20px;
+   }
+   footer{
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 1px;
+   }
+}
+ @media (max-width:900px)
+ {
+.burger .burgerC{
+   width: 650px;
+   margin-left: 80px;
+    
+}
+
+.burger .burgerC h1{
+    font-size: 60px;
+    font-weight: 500;
+}
+.burger .burgerC span{
+  
+   left: 130px;
+   
+}
+.burger .burgerC p{
+    
+    left: 80px;
+}
+
+.burger .burgerC button{
+     
+     
+      left: 130px;
+     
+      width: 150px;
+      height: 40px;
+     
+} 
+.best{
+    margin-top: 660px;
+   }
+.Store figure{
+     margin-left:140px;
+   }
+.best1{
+      
+       margin-left: 80px;
+   } 
+ } 
+  @media (max-width:800px){
+      .burger .burgerC{
+       width: 350px;
+    
+}
+.burger .burgerC h1{
+    font-size: 40px;
+    font-weight: 500;
+}
+.burger .burgerC span{
+  
+   left: 90px;
+   
+}
+.burger .burgerC p{
+    
+    left: 40px;
+}
+
+.burger .burgerC button{
+     
+     
+      left: 90px;
+     
+      width: 150px;
+      height: 40px;
+     
+}
+.banners .food,.karthi{
+    
+    margin-left:0px ;
+   }
+   .best{
+    margin-top: 660px;
+   }
+.Blogs .all{
+       
+        margin-left:50px;
+    }
+    .Store figure{
+     margin-left:150px;
+   }
+   .best1{
+      
+       margin-left: 80px;
+   }
+   .banners{
+   
+    margin-left: 50px;
+    
+   }
+  }
+    @media (max-width:750px){
+           .Store figure{
+     margin-left:10px;
+   }
+    }
+@media(max-width:500px)
+{
+     
+      .burger .burgerC{
+        margin-left: 30px;
+       width: 280px;
+    
+}
+.best{
+    margin-top: 660px;
+   }
+.burger .burgerC h1{
+    font-size: 25px;
+    font-weight: 500;
+
+}
+.burger .burgerC span{
+    font-size: 15px;
+   left: 10px;
+   
+}
+.burger .burgerC p{
+    font-size: 13px;
+    left: 3px;
+}
+
+.burger .burgerC button{
+     
+     
+      left: 10px;
+     
+      width: 100px;
+      height: 30px;
+     
+}
+
+   .best1{
+      
+       margin-left: 100px;
+   }
+   .best1 figure .image img {
+      width: 250px;
+      height: 260px;
+      transition: all 0.6s ease; 
+    }
+    .best1 figure .image span{
+        width: 250px;
+    }
+    .Blogs .all{
+       
+        margin-left:80px;
+    }
+        .Blogs figure{
+        width: 270px;
+    }
+     .Blogs figure .image1{
+        width: 270px;
+        height: 220px;
+    }
+    .banners{
+   
+    margin-left: 10px;
+    
+   }
+   .banners figure div h2{
+        font-size: 20px;
+    }
+    .banners figure div button{
+        width: 130px;
+        border: none;
+    }
+ 
+}
+@media(max-width:410px)
+{
+  /* .Store figure{
+     margin-left:30px;
+   } */
+   .best1{
+      
+       margin-left: 0px;
+   }
+   .best1 figure .image img {
+      width: 350px;
+      height: 360px;
+      transition: all 0.6s ease; 
+    }
+    .best1 figure .image span{
+        width: 300px;
+    } 
+    .Blogs .all{
+       
+        margin-left:00px;
+    }
+        .Blogs figure{
+        width: 350px;
+    }
+    .best{
+    margin-top: 660px;
+   }
+     .Blogs figure .image1{
+        width: 350px;
+        height: 250px;
+    } 
+    /* .banners{
+   
+   } */
+   .banners .food,.karthi{
+    width: 300px;
+    height: 180px;
+   }
+   .banners figure div h2{
+        font-size: 16px;
+    }
+    .banners figure div button{
+        width: 100px;
+        border: none;
+    }
+}
+
+/* @media screen and (max-width:955px){
+    .banners{
+    margin-top: 140px;
+    margin-left: 90px;
+    display: flex;
+    flex-wrap: wrap;
+   }
+    .Store figure{
+      margin-left: 200px;
+   } 
+   .best{
+    margin-top: 650px;
+   }
+   .best1{
+      display:flex;
+      flex-wrap: wrap;
+       margin-left: 100px;
+   }
+    
+    
+}
+@media screen and(max-width:855px){
+   .Blogs .all{
+    display: flex;
+    
+    /* margin-left: 30px; */
+    /*}
+    .Blogs figure{
+        width: 230px;
+    }
+     .Blogs figure .image1{
+        width: 230px;
+        height: 180px;
+    }  */
+     /* .Store figure{
+      margin-left: 100px;
+   }
+    .banners{
+    margin-top: 120px;
+    margin-left: 30px;
+    display: flex;
+    flex-wrap: wrap;
+   }
+   .banners .food,.karthi{
+    width: 500px;
+   }
+    .best{
+    margin-top: 640px;
+   }
+   .best1{
+      display:flex;
+      flex-wrap: wrap;
+       margin-left: 120px;
+   }
+   
+   .burger div{
+   position: absolute;
+   top: 40%;
+   left: 20%;
+   
+}
+.burger div h1{
+    font-size: 60px;
+    font-weight: 500;
+}
+.burger div span{
+    left: 130px;
+}
+.burger div p{
+     
+      left: 80px;
+}
+.burger div button{
+    left: 130px;
+}
+ footer{
+    display: flex;
+    flex-wrap: wrap;
+    } */
+
+ /* @media screen and (max-width:700px)
+ {
+    .Blogs .all{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 30px;
+    }
+    .Blogs figure{
+        width: 270px;
+    }
+     .Blogs figure .image1{
+        width: 270px;
+        height: 220px;
+    } 
+     .Store figure{
+      margin-left: 100px;
+   }
+    .banners{
+    margin-top: 120px;
+    margin-left: 30px;
+    display: flex;
+    flex-wrap: wrap;
+   }
+   .banners .food,.karthi{
+    width: 500px;
+   }
+    .best{
+    margin-top: 640px;
+   }
+   .best1{
+      display:flex;
+      flex-wrap: wrap;
+       margin-left: 120px;
+   }
+   
+   .burger div{
+   position: absolute;
+   top: 40%;
+   left: 20%;
+   
+}
+.burger div h1{
+    font-size: 60px;
+    font-weight: 500;
+}
+.burger div span{
+    left: 130px;
+}
+.burger div p{
+     
+      left: 80px;
+}
+.burger div button{
+    left: 130px;
+}
+ footer{
+    
+    display: flex;
+    flex-wrap: wrap;
+    }
+    
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
